@@ -3,7 +3,7 @@
 
 package:
   name: r-simcdm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e117ad0b2d4db3c3fe8d1b7a0e91b4bd8c2864345653d82fb64ad943550c90df
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
